@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhakti | Curious Mind &amp; Future Ethical Hacker</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Bhakti — First-year BCA (CTIS) student at Nath School of Business and Technology (NSBT), aspiring Ethical Hacker, and creative mind."
+  />
+
+  <!-- Google Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (cyber accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Cybersecurity Background Effects -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-bottom" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Bhakti Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Bhakti</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#interests" class="nav-link">Interests</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>BCA – CTIS · First Year @ NSBT</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Bhakti</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Curious Mind. Future Ethical Hacker.
+          </p>
+
+          <p class="hero-description">
+            I am a first-year BCA (CTIS) student at Nath School of Business and Technology,
+            exploring web technologies and building the foundation for a career in cybersecurity
+            and ethical hacking. Driven by curiosity, creativity, and a love for fresh challenges.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">
+              <span>Explore My Journey</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#goals" class="btn btn-secondary">
+              <span>Future Vision</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Futuristic Cyber Identity Card -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="cyber-card">
+            <div class="cyber-card-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-tag">profile.init()</span>
+            </div>
+
+            <div class="cyber-avatar-wrap">
+              <div class="cyber-ring"></div>
+              <div class="cyber-shield">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.4-7 9.9-4-1.5-7-5.4-7-9.9V6l7-3z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12.2l1.8 1.8 3.5-3.8" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="terminal-lines">
+              <div class="t-line"><span class="t-key">name:</span> <span class="t-val">"Bhakti"</span></div>
+              <div class="t-line"><span class="t-key">mindset:</span> <span class="t-val">"Curious &amp; Creative"</span></div>
+              <div class="t-line"><span class="t-key">focus:</span> <span class="t-val">"HTML, CSS &amp; Cyber Basics"</span></div>
+              <div class="t-line"><span class="t-key">mission:</span> <span class="t-val t-highlight">"Ethical Hacker"</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 01. ABOUT ME</span>
+          <h2 class="section-title">Curiosity Meets <span class="gradient-text">Creativity</span></h2>
+          <p class="section-subtitle">
+            Always asking "how does this work?" and turning everyday curiosity into technical growth.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-main reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I'm <strong>Bhakti</strong>, a curious learner who enjoys discovering how technology,
+              design, and security connect behind the scenes. I dislike boring routines and prefer
+              dynamic environments where I can experiment, create, and learn something new every day.
+            </p>
+            <p>
+              Whether I'm structuring a clean webpage, blending colors on a canvas, or exploring
+              how digital systems stay protected, I bring curiosity and energy to everything I do.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="glass-card highlight-card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <div>
+                <h4>Curious Mind</h4>
+                <p>Eager to explore how websites, networks, and security systems operate.</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <h4>No Boring Routines</h4>
+                <p>Thrives on variety, creative problem-solving, and hands-on learning.</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              </div>
+              <div>
+                <h4>Security Ambition</h4>
+                <p>Focused on growing from web fundamentals into ethical hacking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 02. EDUCATION</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Foundation</span></h2>
+          <p class="section-subtitle">
+            Building core computer science and cloud-technology skills step by step.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item glass-card">
+            <div class="timeline-badge">Current · First Year</div>
+            <div class="timeline-header">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422A12.083 12.083 0 0112 21.5a12.083 12.083 0 01-6.16-10.922L12 14z" />
+                </svg>
+              </div>
+              <div>
+                <h3>BCA – CTIS (Bachelor of Computer Applications)</h3>
+                <p class="institution">Nath School of Business and Technology (NSBT)</p>
+              </div>
+            </div>
+            <p class="timeline-desc">
+              Currently in my first year of the Cloud Technology &amp; Information Security (CTIS)
+              track. Developing a strong understanding of computing fundamentals, web structure,
+              and the core concepts that lead into information security.
+            </p>
+            <div class="tag-row">
+              <span class="tag">First Year</span>
+              <span class="tag">CTIS Track</span>
+              <span class="tag">NSBT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 03. TECHNICAL SKILLS</span>
+          <h2 class="section-title">Current <span class="gradient-text">Toolkit</span></h2>
+          <p class="section-subtitle">
+            Starting strong with the building blocks of the web while expanding my technical horizons.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- HTML Card -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </div>
+              <span class="skill-badge">Core Web</span>
+            </div>
+            <h3>HTML</h3>
+            <p>
+              Writing clean, semantic HTML5 markup to structure accessible, well-organized web
+              pages with meaningful sections, forms, and navigation.
+            </p>
+            <div class="skill-meter" aria-label="Skill focus: Foundations">
+              <div class="skill-meter-label">
+                <span>Semantic Structure &amp; Forms</span>
+                <span class="mono">Active</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 78%;"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CSS Card -->
+          <article class="glass-card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                </svg>
+              </div>
+              <span class="skill-badge">Visual Design</span>
+            </div>
+            <h3>CSS</h3>
+            <p>
+              Styling modern, responsive interfaces with Flexbox, CSS Grid, gradients,
+              hover transitions, and custom properties for clean dark-mode aesthetics.
+            </p>
+            <div class="skill-meter" aria-label="Skill focus: Responsive Styling">
+              <div class="skill-meter-label">
+                <span>Responsive Layouts &amp; Animations</span>
+                <span class="mono">Active</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 74%;"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOBBIES & INTERESTS SECTION ================= -->
+    <section id="interests" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 04. HOBBIES &amp; INTERESTS</span>
+          <h2 class="section-title">Beyond the <span class="gradient-text">Screen</span></h2>
+          <p class="section-subtitle">
+            Creativity and curiosity shape my personality both inside and outside of tech.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="glass-card interest-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 00-9 9c0 4.418 3.582 8 8 8 1.105 0 2-.895 2-2 0-.518-.197-.99-.52-1.344-.31-.34-.48-.788-.48-1.256 0-.773.627-1.4 1.4-1.4H16a5 5 0 005-5c0-3.866-4.03-6-9-6z" />
+                <circle cx="8.5" cy="10.5" r="1" fill="currentColor" />
+                <circle cx="11.5" cy="7.5" r="1" fill="currentColor" />
+                <circle cx="15.5" cy="9.5" r="1" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>Painting</h3>
+            <p>
+              Painting is my favorite creative outlet. Experimenting with colors, textures,
+              and composition sharpens my eye for detail—something that also inspires how I
+              design clean, expressive user interfaces.
+            </p>
+          </article>
+
+          <article class="glass-card interest-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+              </svg>
+            </div>
+            <h3>Shopping</h3>
+            <p>
+              I love shopping, discovering new styles, and keeping up with fresh aesthetics.
+              It keeps life exciting, sparks inspiration, and breaks away from repetitive,
+              boring routines.
+            </p>
+          </article>
+
+          <article class="glass-card interest-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+            </div>
+            <h3>Dynamic Experiences</h3>
+            <p>
+              I thrive when every day feels different—learning new concepts, exploring fresh
+              ideas, and staying away from monotonous routines.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FUTURE GOALS SECTION ================= -->
+    <section id="goals" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 05. FUTURE GOALS</span>
+          <h2 class="section-title">Roadmap to <span class="gradient-text">Ethical Hacking</span></h2>
+          <p class="section-subtitle">
+            My long-term ambition is to become a professional Ethical Hacker who protects systems and data.
+          </p>
+        </div>
+
+        <div class="goals-grid">
+          <article class="glass-card goal-card reveal">
+            <span class="step-num">01</span>
+            <h3>Master Core Foundations</h3>
+            <p>
+              Strengthen my BCA – CTIS coursework, web fundamentals (HTML &amp; CSS), and
+              programming logic to understand how modern applications are built.
+            </p>
+          </article>
+
+          <article class="glass-card goal-card reveal">
+            <span class="step-num">02</span>
+            <h3>Explore Networks &amp; Security</h3>
+            <p>
+              Dive into computer networks, Linux, and information security principles to learn
+              how data travels and where vulnerabilities can occur.
+            </p>
+          </article>
+
+          <article class="glass-card goal-card reveal">
+            <span class="step-num">03</span>
+            <h3>Ethical Hacking &amp; Defense</h3>
+            <p>
+              Practice responsible vulnerability assessment, penetration testing concepts,
+              and cybersecurity defense to help make the digital world safer.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS & ACHIEVEMENTS SECTION ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 06. PROJECTS &amp; ACHIEVEMENTS</span>
+          <h2 class="section-title">The Journey <span class="gradient-text">Begins Here</span></h2>
+        </div>
+
+        <div class="glass-card launchpad-card reveal">
+          <div class="launchpad-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+            </svg>
+          </div>
+          <div class="launchpad-content">
+            <span class="status-badge">Chapter 01 · In Progress</span>
+            <h3>Currently Exploring &amp; Building My Skills</h3>
+            <p>
+              I am at the beginning of my learning journey in BCA (CTIS) and currently have no
+              formal achievements or completed projects to showcase yet. Right now, my focus is on
+              learning consistently, practicing HTML and CSS, and preparing for upcoming hands-on
+              projects in web development and cybersecurity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 07. CONTACT</span>
+          <h2 class="section-title">Send an <span class="gradient-text">Enquiry</span></h2>
+          <p class="section-subtitle">
+            Have a question, learning tip, or want to connect? Fill out the enquiry form below.
+          </p>
+        </div>
+
+        <div class="contact-wrapper glass-card reveal">
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>
+              I'm always excited to learn from peers, mentors, and fellow tech enthusiasts—especially
+              about web design, BCA studies, and getting started in ethical hacking.
+            </p>
+            <div class="info-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>
+                <strong>Form Note:</strong> This form validates your message locally. Connect an
+                email service (such as Formspree or EmailJS) in <code>script.js</code> to receive
+                live submissions.
+              </span>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What is this regarding?"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Enquiry</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Bhakti</span>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> Bhakti. All rights reserved.
+      </p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">
+        Back to top ↑
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
